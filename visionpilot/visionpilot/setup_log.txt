@@ -1,0 +1,7 @@
+VisionPilot setup started Sat 11/21/2026 15:37:14.15 
+STEP1 installing python 
+Found Python 3.11 [Python.Python.3.11] Version 3.11.9
+This application is licensed to you by its owner.
+Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+Successfully verified installer hash
+Starting package install...
