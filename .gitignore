@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.pt
+faces/*/
+faces/model.yml
+faces/labels.json
+.idea/
+.vscode/
